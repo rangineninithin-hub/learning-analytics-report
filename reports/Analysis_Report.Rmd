@@ -1,0 +1,18 @@
+---
+title: "FutureLearn MOOC Learning Analytics"
+author: "Nithin Rangineni"
+date: "`r Sys.Date()`"
+output: html_document
+
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+knitr::opts_knit$set(root.dir= normalizePath('..'))
+```
+
+```{r load_project, include=FALSE}
+library(ProjectTemplate)
+load.project()
+```
+
