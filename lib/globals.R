@@ -5,7 +5,8 @@ library(stringr)
 library(lubridate)
 library(ggplot2)
 library(tidyr)
-
+library(tidyverse)
+library(kableExtra)
 
 # Add any project specific configuration here.
 add.config(
