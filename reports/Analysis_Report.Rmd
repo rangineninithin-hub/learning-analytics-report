@@ -253,7 +253,7 @@ Future work could explore causal relationships, investigate quiz difficulty effe
 ## Deployment
 
 The stakeholders, specifically the **Course Management Team** and **Learning Designers**, can now utilize the insights from this CRISP-DM process to inform course iterations. The identification of the "Week 2 hurdle" and the strong correlation between quiz participation and retention suggests that early-course interventions—such as automated encouragement emails or moving interactive quizzes earlier in the curriculum—could potentially improve overall completion rates. These findings will be presented in a summary briefing to the University’s Digital Education committee to guide future MOOC development strategies.
-
+  
 
 # Final Conclusions
 
