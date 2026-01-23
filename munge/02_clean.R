@@ -1,7 +1,8 @@
+
+
 message("02_clean.R started")
 
-library(dplyr)
-
+# Helper function to parse time with multiple formats
 parse_time <- function(x) {
   x <- trimws(as.character(x))
   x[x %in% c("", "NA", "N/A", "NULL", "null")] <- NA_character_
@@ -49,7 +50,7 @@ quest_clean <- quest_raw %>%
     )
   )
 
-# --- Enrolments (not used in Cycle 1 if you want purely behavioural, but ok to keep) ---
+# --- Enrolments ---
 enrol_clean <- enrol_raw %>%
   mutate(
     enrolled_at = parse_time(enrolled_at),
@@ -57,5 +58,10 @@ enrol_clean <- enrol_raw %>%
     fully_participated_at = parse_time(fully_participated_at),
     purchased_statement_at = parse_time(purchased_statement_at)
   )
+
+# Cache cleaned data
+cache("step_clean")
+cache("quest_clean")
+cache("enrol_clean")
 
 message("02_clean.R finished. step_clean exists? ", exists("step_clean"))
